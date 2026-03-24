@@ -1,0 +1,25 @@
+﻿# Compiled files
+target/
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.mvn/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local files
+nums.txt
+circle.txt
+points.txt
+values.json
+tests.json
+report.json
